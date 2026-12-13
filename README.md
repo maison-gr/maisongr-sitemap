@@ -529,4 +529,4 @@ Open source from [Maison GR](https://www.maisongr.com), a software studio in Qu�
 
 ## License
 
-MIT © [Maison GR Inc.](https://www.maisongr.com)
+MIT © [Maison GR](https://www.maisongr.com)
