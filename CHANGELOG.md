@@ -4,6 +4,8 @@ All notable changes to `maisongr-sitemap`. The format follows [Keep a Changelog]
 
 ## [Unreleased]
 
+## [1.8.5] - 2026-12-13
+
 ### Changed
 
 - The author and copyright holder are named "Maison GR" (not "Maison GR Inc.") until the company is incorporated.
